@@ -93,7 +93,7 @@
     "webtourismus/schema_org": "^1.0.0",
     "webtourismus/seasonal_paragraphs": "^1.4.1",
     "webtourismus/splidejs": "^4.1.4",
-    "webtourismus/tailwindcss-cli": "^3.4.10"
+    "webtourismus/tailwindcss-cli": "^3.4.19"
   },
   "require-dev": {
     "drupal/coder": "^9.0",
