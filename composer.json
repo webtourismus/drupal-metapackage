@@ -63,7 +63,7 @@
     "drupal/views_infinite_scroll": "^2.0",
     "drupal/viewsreference": "^2.0@beta",
     "drupal/warmer": "^2.0",
-    "drupal/webform": "^6.2",
+    "drupal/webform": "^6.3.2",
     "drupal/webform_views": "^5.6",
     "drupal/weight": "^3.6",
     "drush/drush": "^13.7.0",
